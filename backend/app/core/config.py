@@ -38,6 +38,8 @@ class Settings(BaseSettings):
     llm_model: str = "qwen3:8b"
     llm_base_url: str = ""
     llm_api_key: str = ""
+    # Ollama model that takes over when a cloud provider fails. Empty turns this off.
+    llm_fallback_model: str = ""
     llm_timeout_seconds: float = 120
     llm_context_tokens: int = 8192
 

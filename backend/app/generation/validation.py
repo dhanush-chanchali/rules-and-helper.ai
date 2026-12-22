@@ -237,6 +237,14 @@ GRADE_CLAIM = re.compile(
     _GRADE + r",?\s+(?:which\s+)?is\s+(not\s+)?(lower|below|higher|above)\s+than\s+(?:an?\s+)?" + _GRADE)
 
 
+MONEY_QUESTION = re.compile(r"\bhow much\b[^?.]*\b(?:fees?|fine|cost|charges?|pay)\b|\b(?:in rupees|amount of the (?:fee|fine))\b", re.I)
+
+
+def lacks_amount(question: str, answer: str) -> bool:
+    """True when a question about a sum of money got an answer without one."""
+    return bool(MONEY_QUESTION.search(question)) and not re.search(r"(?:Rs\.?|₹|INR)\s*\d|\d[\d,]*\s*(?:rupees|/-)", answer, re.I)
+
+
 def false_grade_claims(answer: str, chunks: list[Chunk]) -> list[str]:
     """Corrections for statements like "C is not lower than B+", checked against the grading table."""
     points = grade_points(chunks)

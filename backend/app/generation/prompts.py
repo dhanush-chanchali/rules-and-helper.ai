@@ -119,14 +119,16 @@ def attendance_comparison(question: str, chunks: list[Chunk]) -> str:
     if not limits or not found:
         return ""
     student, minimum = float(found[1] or found[2]), limits["minimum"][0]
+    most = limits["condonation"][0] if limits["condonation"] else 0
     if student >= minimum:
         note = f"{student:g}% MEETS the {minimum}% minimum attendance."
-    else:
-        note = f"{student:g}% is LOWER than the {minimum}% minimum attendance, so the student does NOT meet the minimum."
-        if limits["condonation"]:
-            most, short = limits["condonation"][0], minimum - student
-            note += (f" It is {short:g}% short, which is {'within' if short <= most else 'MORE than'} the {most}% that can be"
-                     " condoned. Condonation is only for the reasons the passages give; without such a reason it does not apply.")
+    elif minimum - student <= most:
+        # Only the document's own numbers appear here: the answer may repeat them, and each must have a source.
+        note = (f"{student:g}% is LOWER than the {minimum}% minimum attendance, so the student does NOT meet the minimum."
+                f" The shortfall is within the {most}% that can be condoned. Condonation is only for the reasons the"
+                " passages give; without such a reason it does not apply.")
+    else:  # Below what can be condoned the passages describe special cases, which a verdict here would hide.
+        return ""
     return f"\n\nATTENDANCE CHECK (this is correct, use it)\n{note}"
 
 

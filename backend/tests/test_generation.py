@@ -101,7 +101,7 @@ def test_compound_questions_are_split():
 
 
 def test_missing_api_key_is_reported():
-    provider = create_provider(Settings(llm_provider="gemini", llm_api_key=""))
+    provider = create_provider(Settings(_env_file=None, llm_provider="gemini", llm_api_key=""))
     with pytest.raises(ProviderError, match="LLM_API_KEY"):
         list(provider.stream([]))
 
@@ -176,3 +176,9 @@ def test_details_dropped_from_a_quoted_rule_are_added_verbatim():
     assert f"Full rule: “{rule}” [1]" in validation.add_omitted_rules(short, raw, source)
     full = f"**Answer**\n- {rule} [1]"
     assert validation.add_omitted_rules(full, raw, source) == full
+
+
+def test_a_question_about_money_needs_an_amount():
+    assert validation.lacks_amount("How much is the condonation fee in rupees?", "Students will be levied a fee [1].")
+    assert not validation.lacks_amount("How much is the fine for copying?", "The fine is Rs. 1000 [1].")
+    assert not validation.lacks_amount("How much attendance do I need?", "You need 85% [1].")

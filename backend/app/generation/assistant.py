@@ -97,6 +97,8 @@ class Assistant:
         elif numbers := validation.unsupported_numbers(text, question, cited):
             problems.append(f"These numbers are not in the cited passages: {', '.join(numbers)}.")
         problems += validation.false_grade_claims(text, chunks)
+        if validation.lacks_amount(question, text):
+            problems.append(f"The question asks how much money, and your answer gives no amount. If the passages do not state the amount, reply with exactly {NOT_FOUND}.")
         if invalid:
             problems.append("It cites passage numbers that were not provided.")
         return text, cited, problems
