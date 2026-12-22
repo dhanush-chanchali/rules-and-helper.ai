@@ -1,0 +1,493 @@
+{
+  "scope": "official",
+  "model": "qwen3:8b",
+  "finished_at": "2026-12-22T11:51:44",
+  "summary": {
+    "passed": 10,
+    "total": 10,
+    "fact_coverage": 1.0,
+    "retrieval_hit_rate": 1.0,
+    "citation_coverage": 1.0,
+    "citation_precision": 1.0,
+    "unsupported_number_rate": 0.0,
+    "out_of_scope_rejection": null,
+    "median_latency_ms": 24946
+  },
+  "results": [
+    {
+      "id": "Q01",
+      "category": "official",
+      "question": "What is the minimum attendance needed for course promotion and to write the semester-end exam?",
+      "expected_pages": [
+        [
+          11,
+          27
+        ]
+      ],
+      "answer": "**Answer**\n- The minimum attendance needed for course promotion and to write the semester-end exam is 85% [1][2].\n\n**Conditions / Exceptions**\n- The condonation of up to 10% attendance by the Principal, College of Engineering, is possible for medical emergencies with proper documentation submitted within a week [2].\n- Marginal cases with attendance slightly below 75% due to severe medical or valid reasons may be considered for further relaxation by the condonation board appointed and headed by the Vice-Chancellor [2].",
+      "answered": true,
+      "citations": [
+        {
+          "section": "FAQs",
+          "subsection": "",
+          "pdf_pages": [
+            27
+          ],
+          "printed_pages": [
+            28
+          ]
+        },
+        {
+          "section": "Attendance requirements leading to promotion",
+          "subsection": "",
+          "pdf_pages": [
+            11
+          ],
+          "printed_pages": [
+            12
+          ]
+        }
+      ],
+      "facts_total": 1,
+      "facts_missing": [],
+      "forbidden_found": [],
+      "behaviour_ok": true,
+      "citations_ok": true,
+      "retrieval_ok": true,
+      "citation_precision": 1.0,
+      "unsupported_numbers": false,
+      "latency_ms": 22446,
+      "passed": true
+    },
+    {
+      "id": "Q02",
+      "category": "official",
+      "question": "I have 78% attendance because of a medical emergency. Can I write the semester-end exam, what must I do, and will I get attendance marks?",
+      "expected_pages": [
+        [
+          11
+        ]
+      ],
+      "answer": "**Answer**\n- You may be eligible for condonation for your medical emergency, but you must provide proper documentation and may be subject to a condonation fee [1]. \n- You will not receive attendance marks because your attendance is below 85%, even with condonation [2]. \n- You may be detained in the course if your attendance is below 75% [3].\n\n**Conditions / Exceptions**\n- The condonation is limited to medical emergencies and requires proper documentation submitted within a week [1].\n- The condonation fee is levied to appear for the semester-end exam [1].\n- Attendance marks are only awarded for attendance ranges of 85-88%, 89-91%, etc., and below 85% results in zero marks, even with condonation [2].\n- Full rule: “Condonation: Up to 10% condonation by Principal, College of Engineering, is possible for medical emergencies with proper documentation submitted within a week. Students will be levied a condonation fee to appear for the semester-end exam.” [1]\n- Full rule: “Mark Distribution: Marks are awarded based on attendance ranges: 85-88% = 1 mark, 89-91% = 2 marks, and so on. Below 85% results in zero marks, even with condonation.” [2]",
+      "answered": true,
+      "citations": [
+        {
+          "section": "Attendance requirements leading to promotion",
+          "subsection": "",
+          "pdf_pages": [
+            11
+          ],
+          "printed_pages": [
+            12
+          ]
+        },
+        {
+          "section": "Attendance-based marks",
+          "subsection": "",
+          "pdf_pages": [
+            11
+          ],
+          "printed_pages": [
+            12
+          ]
+        },
+        {
+          "section": "FAQs",
+          "subsection": "",
+          "pdf_pages": [
+            27
+          ],
+          "printed_pages": [
+            28
+          ]
+        }
+      ],
+      "facts_total": 6,
+      "facts_missing": [],
+      "forbidden_found": [],
+      "behaviour_ok": true,
+      "citations_ok": true,
+      "retrieval_ok": true,
+      "citation_precision": 1.0,
+      "unsupported_numbers": false,
+      "latency_ms": 57936,
+      "passed": true
+    },
+    {
+      "id": "Q03",
+      "category": "official",
+      "question": "In the College of Engineering, how are marks split between Semester-In and Semester-End evaluation, and what is needed to pass?",
+      "expected_pages": [
+        [
+          12
+        ]
+      ],
+      "answer": "**Answer**\n- In the College of Engineering, marks are split between Semester-In and Semester-End evaluation as follows: Semester-In evaluation accounts for 60% of the aggregate marks of the course, and Semester-End examination accounts for 40% [1]. To pass, a student must meet or exceed the minimum passing marks specified for each end semester summative assessment component mentioned in the course handout [2].\n\n**Conditions / Exceptions**\n- The minimum requirement for pass percent in (A+B) total is 40% [1].\n- The minimum requirement for pass percent in B (Sem End Examination alone) is 40% [1].\n- The distribution of weightage for various evaluation components are decided and notified by the course coordinator through the course handout after approval by the Dean Academics, prior to the beginning of the semester [2][3].",
+      "answered": true,
+      "citations": [
+        {
+          "section": "Assessment & Evaluation",
+          "subsection": "",
+          "pdf_pages": [
+            12
+          ],
+          "printed_pages": [
+            13
+          ]
+        },
+        {
+          "section": "Semester-End Evaluation",
+          "subsection": "",
+          "pdf_pages": [
+            13
+          ],
+          "printed_pages": [
+            14
+          ]
+        },
+        {
+          "section": "Semester-In Evaluation",
+          "subsection": "",
+          "pdf_pages": [
+            13
+          ],
+          "printed_pages": [
+            14
+          ]
+        }
+      ],
+      "facts_total": 4,
+      "facts_missing": [],
+      "forbidden_found": [],
+      "behaviour_ok": true,
+      "citations_ok": true,
+      "retrieval_ok": true,
+      "citation_precision": 1.0,
+      "unsupported_numbers": false,
+      "latency_ms": 98226,
+      "passed": true
+    },
+    {
+      "id": "Q04",
+      "category": "official",
+      "question": "Under absolute grading, what letter grade and grade point does 72% get? When can relative grading be used?",
+      "expected_pages": [
+        [
+          15
+        ]
+      ],
+      "answer": "**Answer**\n- Under absolute grading, 72% gets the letter grade A and a grade point of 8 [1].\n- Relative grading can be used when the number of registered students in a section of a course is greater than or equal to 25 [2].\n\n**Conditions / Exceptions**\n- The letter grade and grade point for 72% under absolute grading are based on the predetermined criteria and are not compared to other students' performance [3].\n- Relative grading is only applicable to a section of a course in which the number of registered students is greater than or equal to 25, and the choice of grading system is decided by the Course Coordinator with due approval of Dean Academics [2].\n- Full rule: “At the end of all evaluation components based on the performance of the student, each student is awarded based on absolute/relative grading system. Relative grading is only applicable to a section of a course in which the number of registered students is greater than or equal to 25. Choice of grading system is decided by the Course Coordinator with due approval of Dean Academics and is specified in the course handout.” [2]",
+      "answered": true,
+      "citations": [
+        {
+          "section": "Grading Process",
+          "subsection": "(i) Absolute Grading",
+          "pdf_pages": [
+            15
+          ],
+          "printed_pages": [
+            16
+          ]
+        },
+        {
+          "section": "Grading Process",
+          "subsection": "",
+          "pdf_pages": [
+            15
+          ],
+          "printed_pages": [
+            16
+          ]
+        },
+        {
+          "section": "Terminology",
+          "subsection": "",
+          "pdf_pages": [
+            22
+          ],
+          "printed_pages": [
+            23
+          ]
+        }
+      ],
+      "facts_total": 3,
+      "facts_missing": [],
+      "forbidden_found": [],
+      "behaviour_ok": true,
+      "citations_ok": true,
+      "retrieval_ok": true,
+      "citation_precision": 1.0,
+      "unsupported_numbers": false,
+      "latency_ms": 134893,
+      "passed": true
+    },
+    {
+      "id": "Q05",
+      "category": "official",
+      "question": "What are the conditions for First Class with Distinction, and does taking a supplementary exam affect it?",
+      "expected_pages": [
+        [
+          10
+        ],
+        [
+          17
+        ]
+      ],
+      "answer": "**Answer**\n- To be awarded First Class with Distinction, a student must have a CGPA greater than or equal to 7.75, have cleared all courses in the first attempt, and fulfilled all program requirements within the specified minimum years duration [1]. \n- Taking a supplementary exam disqualifies a student from being awarded First Class with Distinction [2].\n\n**Conditions / Exceptions**\n- The eligibility for First Class with Distinction is not available to students who opt for the Supplementary option [2].",
+      "answered": true,
+      "citations": [
+        {
+          "section": "Award of Class",
+          "subsection": "",
+          "pdf_pages": [
+            10
+          ],
+          "printed_pages": [
+            11
+          ]
+        },
+        {
+          "section": "Supplementary",
+          "subsection": "",
+          "pdf_pages": [
+            17
+          ],
+          "printed_pages": [
+            18
+          ]
+        }
+      ],
+      "facts_total": 4,
+      "facts_missing": [],
+      "forbidden_found": [],
+      "behaviour_ok": true,
+      "citations_ok": true,
+      "retrieval_ok": true,
+      "citation_precision": 1.0,
+      "unsupported_numbers": false,
+      "latency_ms": 79203,
+      "passed": true
+    },
+    {
+      "id": "Q06",
+      "category": "official",
+      "question": "Who is eligible for a betterment exam, and how does it affect an Honors degree?",
+      "expected_pages": [
+        [
+          16
+        ]
+      ],
+      "answer": "**Answer**\n- A student is eligible for a betterment exam if they have passed the course, their CGPA is less than or equal to 6.75, and their grade in the respective course is equal to or lower than a 'C' [1]. \n- Opting for the betterment option makes a student ineligible for the award of a Degree with Honors [2].\n\n**Conditions / Exceptions**\n- The betterment exam is not applicable for courses with an L-T-P-S structure such as 0-0-X-X, 0-0-X-0, 0-0-0-X, Social Internship, Technical Internship, Seminar, Term Paper, Project, Capstone Project, Practice School, Industrial Internship [2].\n- Full rule: “A student may reappear for the semester-end examination for betterment, only in the theory part of a course to improve their grade, provided that the student has passed the course, his/her CGPA is less than or equal to 6.75 and the grade in the respective course is equal to or lower than a 'C'. In case of reappearing for a course, the best of the two grades will be considered.” [1]",
+      "answered": true,
+      "citations": [
+        {
+          "section": "Betterment",
+          "subsection": "",
+          "pdf_pages": [
+            16
+          ],
+          "printed_pages": [
+            17
+          ]
+        },
+        {
+          "section": "Betterment",
+          "subsection": "",
+          "pdf_pages": [
+            16
+          ],
+          "printed_pages": [
+            17
+          ]
+        }
+      ],
+      "facts_total": 5,
+      "facts_missing": [],
+      "forbidden_found": [],
+      "behaviour_ok": true,
+      "citations_ok": true,
+      "retrieval_ok": true,
+      "citation_precision": 1.0,
+      "unsupported_numbers": false,
+      "latency_ms": 21584,
+      "passed": true
+    },
+    {
+      "id": "Q07",
+      "category": "official",
+      "question": "What is the maximum number of credits I can register for in a regular semester and in the summer term?",
+      "expected_pages": [
+        [
+          5,
+          28
+        ],
+        [
+          6,
+          28
+        ]
+      ],
+      "answer": "**Answer**\n- In a regular semester, the maximum number of credits you can register for is 30 [1].\n- In the summer term, the maximum number of credits you can register for is 12 [2].\n\n**Conditions / Exceptions**\n- The maximum credit load per semester is 30, but students in honors programs or pursuing a minor may be allowed to take on a heavier load through overloading, subject to eligibility criteria [1].\n- The maximum credit load for the summer term is 12, and the same policies apply as in regular semesters, except that attendance condonation is not available in the summer [2].",
+      "answered": true,
+      "citations": [
+        {
+          "section": "Registration Process",
+          "subsection": "Key Guidelines",
+          "pdf_pages": [
+            5
+          ],
+          "printed_pages": [
+            6
+          ]
+        },
+        {
+          "section": "Registration Process",
+          "subsection": "Summer Term Registration",
+          "pdf_pages": [
+            6
+          ],
+          "printed_pages": [
+            7
+          ]
+        }
+      ],
+      "facts_total": 2,
+      "facts_missing": [],
+      "forbidden_found": [],
+      "behaviour_ok": true,
+      "citations_ok": true,
+      "retrieval_ok": true,
+      "citation_precision": 1.0,
+      "unsupported_numbers": false,
+      "latency_ms": 9664,
+      "passed": true
+    },
+    {
+      "id": "Q08",
+      "category": "official",
+      "question": "What is the difference between a Minor degree and a Double Major in additional credits required?",
+      "expected_pages": [
+        [
+          4
+        ]
+      ],
+      "answer": "**Answer**\n- A Minor degree requires an additional 20 credits from another discipline [1], while a Double Major requires 40 additional credits from the selected second major stream [1].\n\n**Conditions / Exceptions**\n- The additional credits for a Minor degree must be from another discipline and must be part of a specified set of courses [1].\n- Full rule: “Minor: Minor degree can be awarded if student fulfills all the program requirements of their discipline and are successful in completing a specified set of courses from another discipline through which they earn an additional 20 credits are eligible to get minor degree in that discipline.” [1]",
+      "answered": true,
+      "citations": [
+        {
+          "section": "Academic Flexibilities",
+          "subsection": "Program Add-ons",
+          "pdf_pages": [
+            4
+          ],
+          "printed_pages": [
+            5
+          ]
+        }
+      ],
+      "facts_total": 2,
+      "facts_missing": [],
+      "forbidden_found": [],
+      "behaviour_ok": true,
+      "citations_ok": true,
+      "retrieval_ok": true,
+      "citation_precision": 1.0,
+      "unsupported_numbers": false,
+      "latency_ms": 11255,
+      "passed": true
+    },
+    {
+      "id": "Q09",
+      "category": "official",
+      "question": "What are the penalties for copying from unauthorised material and for impersonation in an examination?",
+      "expected_pages": [
+        [
+          20,
+          21
+        ],
+        [
+          21
+        ]
+      ],
+      "answer": "**Answer**\n- Copying from unauthorized material during an exam results in expulsion from the examination hall, cancellation of the exam performance in that subject, and a fine of Rs. 1000 [1].\n- Impersonation during an examination results in both the impersonator and the original candidate being expelled from the exam hall [2]. The original candidate's performance will be cancelled in all subjects, including practical and project work, and they will be barred from exams for two consecutive semesters [2]. Continuation in the course is subject to academic regulations [2]. The impersonator (if an outsider) will be handed over to the police [2].\n\n**Conditions / Exceptions**\n- The penalty for copying from unauthorized material is applicable to any unauthorized material, including paper, books, programmable calculators, palm computers, etc. [1].",
+      "answered": true,
+      "citations": [
+        {
+          "section": "Malpractice penalty policy",
+          "subsection": "",
+          "pdf_pages": [
+            20,
+            21
+          ],
+          "printed_pages": [
+            21,
+            22
+          ]
+        },
+        {
+          "section": "Malpractice penalty policy",
+          "subsection": "",
+          "pdf_pages": [
+            21
+          ],
+          "printed_pages": [
+            22
+          ]
+        }
+      ],
+      "facts_total": 6,
+      "facts_missing": [],
+      "forbidden_found": [],
+      "behaviour_ok": true,
+      "citations_ok": true,
+      "retrieval_ok": true,
+      "citation_precision": 1.0,
+      "unsupported_numbers": false,
+      "latency_ms": 18790,
+      "passed": true
+    },
+    {
+      "id": "Q10",
+      "category": "official",
+      "question": "Can I change my branch? Who is eligible, and from which semester does the change take effect?",
+      "expected_pages": [
+        [
+          10
+        ]
+      ],
+      "answer": "**Answer**\n- You can change your branch if you are in the top 1% based on CGPA until the 2nd semester [1], or if you have successfully completed all first and second semester courses with a CGPA greater than or equal to 8, but the change is at the discretion of the KLEF [1]. \n- The change of branch will take effect from the third semester [1].\n\n**Conditions / Exceptions**\n- The eligibility for branch change is restricted to students who have completed all first and second semester courses and have a CGPA greater than or equal to 8 [1]. \n- The change of branch is subject to the availability of seats in the desired branch [1]. \n- The change of branch is only permitted if the student has fulfilled the admission requirements for the branch into which the change is requested [2].\n- Full rule: “A student admitted to a particular Branch of the B.Tech. Program will normally continue studying in that branch until the completion of the program. However, in special cases the KLEF may permit a student to change from one branch to another after the second semester, provided s/he has fulfilled admission requirement for the branch into which the change is requested. The rules governing change of branch are as listed below:” [2]\n- Full rule: “(b) Apart from students mentioned in above clause, those who have successfully completed all the first and second semester courses and with CGPA greater than or equal to 8 are also eligible to apply, but the change of Branch in such case is purely at the discretion of the KLEF.” [1]",
+      "answered": true,
+      "citations": [
+        {
+          "section": "Branch Transfer",
+          "subsection": "",
+          "pdf_pages": [
+            10
+          ],
+          "printed_pages": [
+            11
+          ]
+        },
+        {
+          "section": "Branch Transfer",
+          "subsection": "",
+          "pdf_pages": [
+            9
+          ],
+          "printed_pages": [
+            10
+          ]
+        }
+      ],
+      "facts_total": 6,
+      "facts_missing": [],
+      "forbidden_found": [],
+      "behaviour_ok": true,
+      "citations_ok": true,
+      "retrieval_ok": true,
+      "citation_precision": 1.0,
+      "unsupported_numbers": false,
+      "latency_ms": 24946,
+      "passed": true
+    }
+  ]
+}

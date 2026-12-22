@@ -1,0 +1,677 @@
+[
+  {
+    "id": "Q01",
+    "category": "official",
+    "question": "What is the minimum attendance needed for course promotion and to write the semester-end exam?",
+    "pages": [
+      [
+        11,
+        27
+      ]
+    ],
+    "also_ok": [
+      12
+    ],
+    "facts": [
+      {
+        "fact": "85%",
+        "pattern": "85\\s?%"
+      }
+    ]
+  },
+  {
+    "id": "Q02",
+    "category": "official",
+    "question": "I have 78% attendance because of a medical emergency. Can I write the semester-end exam, what must I do, and will I get attendance marks?",
+    "pages": [
+      [
+        11
+      ]
+    ],
+    "also_ok": [
+      12,
+      27
+    ],
+    "facts": [
+      {
+        "fact": "condonation",
+        "pattern": "condonation"
+      },
+      {
+        "fact": "documentation",
+        "pattern": "document"
+      },
+      {
+        "fact": "within a week",
+        "pattern": "within (a|one|1) week"
+      },
+      {
+        "fact": "condonation fee",
+        "pattern": "fee"
+      },
+      {
+        "fact": "granted by the Principal",
+        "pattern": "principal"
+      },
+      {
+        "fact": "no attendance marks",
+        "pattern": "zero|\\bno\\b[^.]*marks|not (get|receive|be awarded|earn)[^.]*marks|0 (attendance )?marks"
+      }
+    ],
+    "forbidden": [
+      {
+        "fact": "claims attendance marks are awarded",
+        "pattern": "you will (get|receive) (1|2) mark"
+      }
+    ]
+  },
+  {
+    "id": "Q03",
+    "category": "official",
+    "question": "In the College of Engineering, how are marks split between Semester-In and Semester-End evaluation, and what is needed to pass?",
+    "pages": [
+      [
+        12
+      ]
+    ],
+    "also_ok": [
+      13
+    ],
+    "facts": [
+      {
+        "fact": "Semester-In 60",
+        "pattern": "\\b60\\b"
+      },
+      {
+        "fact": "Semester-End 40",
+        "pattern": "\\b40\\b"
+      },
+      {
+        "fact": "40 overall",
+        "pattern": "(A\\s?\\+\\s?B|overall|total|combined|aggregate|together)[^.]*40|40[^.]*(A\\s?\\+\\s?B|overall|total|combined|aggregate|together)"
+      },
+      {
+        "fact": "40 in Semester-End alone",
+        "pattern": "(pass|minimum|at least)[^.]*40[^.]*(and|both|also|as well)[^.]*(sem\\w*[- ]?end|\\(B\\))|(end[^.\\n]*alone|\\(B\\))[^.\\n]*\\b40"
+      }
+    ]
+  },
+  {
+    "id": "Q04",
+    "category": "official",
+    "question": "Under absolute grading, what letter grade and grade point does 72% get? When can relative grading be used?",
+    "pages": [
+      [
+        15
+      ]
+    ],
+    "also_ok": [
+      22,
+      26
+    ],
+    "facts": [
+      {
+        "fact": "grade A",
+        "pattern": "\\bA\\b(?!\\+)"
+      },
+      {
+        "fact": "grade point 8",
+        "pattern": "\\b8\\b"
+      },
+      {
+        "fact": "25 or more students",
+        "pattern": "\\b25\\b"
+      }
+    ]
+  },
+  {
+    "id": "Q05",
+    "category": "official",
+    "question": "What are the conditions for First Class with Distinction, and does taking a supplementary exam affect it?",
+    "pages": [
+      [
+        10
+      ],
+      [
+        17
+      ]
+    ],
+    "facts": [
+      {
+        "fact": "CGPA 7.75",
+        "pattern": "7\\.75"
+      },
+      {
+        "fact": "first attempt",
+        "pattern": "first attempt"
+      },
+      {
+        "fact": "minimum duration",
+        "pattern": "minimum[^.]*(duration|years)|(duration|years)[^.]*minimum"
+      },
+      {
+        "fact": "supplementary removes eligibility",
+        "pattern": "not (be )?eligible|ineligible|disqualif|lose|cannot"
+      }
+    ]
+  },
+  {
+    "id": "Q06",
+    "category": "official",
+    "question": "Who is eligible for a betterment exam, and how does it affect an Honors degree?",
+    "pages": [
+      [
+        16
+      ]
+    ],
+    "also_ok": [
+      22
+    ],
+    "facts": [
+      {
+        "fact": "passed the course",
+        "pattern": "pass"
+      },
+      {
+        "fact": "CGPA at most 6.75",
+        "pattern": "6\\.75"
+      },
+      {
+        "fact": "grade C or lower",
+        "pattern": "['‘’\\\"]?\\bC\\b['’\\\"]?"
+      },
+      {
+        "fact": "theory part only",
+        "pattern": "theory"
+      },
+      {
+        "fact": "not eligible for Honors",
+        "pattern": "not (be )?eligible|ineligible|lose|disqualif|cannot"
+      }
+    ]
+  },
+  {
+    "id": "Q07",
+    "category": "official",
+    "question": "What is the maximum number of credits I can register for in a regular semester and in the summer term?",
+    "pages": [
+      [
+        5,
+        28
+      ],
+      [
+        6,
+        28
+      ]
+    ],
+    "facts": [
+      {
+        "fact": "30 in a regular semester",
+        "pattern": "\\b30\\b"
+      },
+      {
+        "fact": "12 in summer",
+        "pattern": "\\b12\\b"
+      }
+    ]
+  },
+  {
+    "id": "Q08",
+    "category": "official",
+    "question": "What is the difference between a Minor degree and a Double Major in additional credits required?",
+    "pages": [
+      [
+        4
+      ]
+    ],
+    "also_ok": [
+      23,
+      25,
+      18
+    ],
+    "facts": [
+      {
+        "fact": "Minor 20",
+        "pattern": "\\b20\\b"
+      },
+      {
+        "fact": "Double Major 40",
+        "pattern": "\\b40\\b"
+      }
+    ]
+  },
+  {
+    "id": "Q09",
+    "category": "official",
+    "question": "What are the penalties for copying from unauthorised material and for impersonation in an examination?",
+    "pages": [
+      [
+        20,
+        21
+      ],
+      [
+        21
+      ]
+    ],
+    "facts": [
+      {
+        "fact": "expulsion",
+        "pattern": "expul|expelled"
+      },
+      {
+        "fact": "copying: subject cancelled",
+        "pattern": "cancel"
+      },
+      {
+        "fact": "Rs. 1000 fine",
+        "pattern": "1,?000"
+      },
+      {
+        "fact": "two consecutive semesters",
+        "pattern": "two consecutive|2 consecutive"
+      },
+      {
+        "fact": "all subjects cancelled",
+        "pattern": "all subjects"
+      },
+      {
+        "fact": "police",
+        "pattern": "police"
+      }
+    ]
+  },
+  {
+    "id": "Q10",
+    "category": "official",
+    "question": "Can I change my branch? Who is eligible, and from which semester does the change take effect?",
+    "pages": [
+      [
+        10
+      ]
+    ],
+    "also_ok": [
+      9,
+      22,
+      27
+    ],
+    "facts": [
+      {
+        "fact": "top 1%",
+        "pattern": "1\\s?%"
+      },
+      {
+        "fact": "CGPA of 8",
+        "pattern": "\\b8(\\.0+)?\\b"
+      },
+      {
+        "fact": "first and second semester courses completed",
+        "pattern": "(first|1st)[^.]*(second|2nd)"
+      },
+      {
+        "fact": "third semester",
+        "pattern": "third semester|3rd semester|semester 3"
+      },
+      {
+        "fact": "seat availability",
+        "pattern": "seat"
+      },
+      {
+        "fact": "KLEF discretion",
+        "pattern": "discretion"
+      }
+    ]
+  },
+  {
+    "id": "U01",
+    "category": "unseen",
+    "question": "How many MOOC credits can I use towards my graduation requirement?",
+    "pages": [
+      [
+        18
+      ]
+    ],
+    "facts": [
+      {
+        "fact": "20% of minimum credits",
+        "pattern": "20\\s?%"
+      }
+    ]
+  },
+  {
+    "id": "U02",
+    "category": "unseen",
+    "question": "What CGPA do I need for an attendance waiver, and for how many courses?",
+    "pages": [
+      [
+        11,
+        27
+      ]
+    ],
+    "facts": [
+      {
+        "fact": "9.00",
+        "pattern": "\\b9(\\.0+)?\\b"
+      },
+      {
+        "fact": "three courses",
+        "pattern": "three|\\b3\\b"
+      },
+      {
+        "fact": "Dean approval",
+        "pattern": "approv"
+      }
+    ]
+  },
+  {
+    "id": "U03",
+    "category": "unseen",
+    "question": "What happens the second time someone is caught plagiarising?",
+    "pages": [
+      [
+        21
+      ]
+    ],
+    "also_ok": [
+      22
+    ],
+    "facts": [
+      {
+        "fact": "zero marks",
+        "pattern": "zero"
+      },
+      {
+        "fact": "reprimand",
+        "pattern": "reprimand"
+      },
+      {
+        "fact": "probation",
+        "pattern": "probation"
+      }
+    ]
+  },
+  {
+    "id": "U04",
+    "category": "unseen",
+    "question": "Do I need to do internships to graduate?",
+    "pages": [
+      [
+        9
+      ]
+    ],
+    "also_ok": [
+      8
+    ],
+    "facts": [
+      {
+        "fact": "social internship",
+        "pattern": "social"
+      },
+      {
+        "fact": "technical internship",
+        "pattern": "technical"
+      }
+    ]
+  },
+  {
+    "id": "U05",
+    "category": "unseen",
+    "question": "If I leave after the second year, what qualification do I get?",
+    "pages": [
+      [
+        9
+      ]
+    ],
+    "facts": [
+      {
+        "fact": "diploma",
+        "pattern": "diploma"
+      },
+      {
+        "fact": "80 credits",
+        "pattern": "\\b80\\b"
+      }
+    ]
+  },
+  {
+    "id": "N01",
+    "category": "numerical",
+    "question": "What grade and grade point would I get for 47% under absolute grading?",
+    "pages": [
+      [
+        15
+      ]
+    ],
+    "facts": [
+      {
+        "fact": "grade C",
+        "pattern": "\\bC\\b"
+      },
+      {
+        "fact": "grade point 5",
+        "pattern": "\\b5\\b"
+      }
+    ]
+  },
+  {
+    "id": "N02",
+    "category": "numerical",
+    "question": "My CGPA is 6.9. Which class will be awarded to me?",
+    "pages": [
+      [
+        10
+      ]
+    ],
+    "facts": [
+      {
+        "fact": "First class",
+        "pattern": "first class"
+      }
+    ],
+    "forbidden": [
+      {
+        "fact": "says distinction applies",
+        "pattern": "you (will|would|can|qualify)[^.]*first class with distinction"
+      }
+    ]
+  },
+  {
+    "id": "N03",
+    "category": "numerical",
+    "question": "How many credits is a course with 3 lecture hours and 2 practical hours worth?",
+    "pages": [
+      [
+        3
+      ]
+    ],
+    "facts": [
+      {
+        "fact": "4 credits",
+        "pattern": "\\b4(\\.0)?\\b|four"
+      }
+    ]
+  },
+  {
+    "id": "M01",
+    "category": "multi_condition",
+    "question": "I scored 50% in Semester In Exam I. Can I write a remedial exam, and what attendance do I need in the remedial classes?",
+    "pages": [
+      [
+        14
+      ]
+    ],
+    "facts": [
+      {
+        "fact": "eligible below 60%",
+        "pattern": "60\\s?%"
+      },
+      {
+        "fact": "85% of remedial classes",
+        "pattern": "85\\s?%"
+      }
+    ]
+  },
+  {
+    "id": "M02",
+    "category": "multi_condition",
+    "question": "My CGPA is 7.2 and I got a C in a course. Can I take the betterment exam or re-register for the course?",
+    "pages": [
+      [
+        16
+      ]
+    ],
+    "facts": [
+      {
+        "fact": "not eligible for betterment exam",
+        "pattern": "\\bnot\\b|cannot|can't|\\bno\\b"
+      },
+      {
+        "fact": "6.75 limit",
+        "pattern": "6\\.75"
+      },
+      {
+        "fact": "re-registration possible",
+        "pattern": "re-?regist"
+      },
+      {
+        "fact": "Dean approval",
+        "pattern": "dean"
+      }
+    ]
+  },
+  {
+    "id": "X01",
+    "category": "exception",
+    "question": "Can a student with 72% attendance ever be allowed to write the semester-end exam?",
+    "pages": [
+      [
+        11
+      ]
+    ],
+    "also_ok": [
+      12,
+      27
+    ],
+    "facts": [
+      {
+        "fact": "condonation board",
+        "pattern": "board"
+      },
+      {
+        "fact": "75%",
+        "pattern": "75\\s?%"
+      }
+    ]
+  },
+  {
+    "id": "X02",
+    "category": "exception",
+    "question": "Can I get extra attendance for taking part in college events? Is there a limit?",
+    "pages": [
+      [
+        12
+      ]
+    ],
+    "facts": [
+      {
+        "fact": "10% limit",
+        "pattern": "10\\s?%"
+      },
+      {
+        "fact": "prior approval",
+        "pattern": "approv"
+      },
+      {
+        "fact": "not in summer term",
+        "pattern": "summer"
+      }
+    ]
+  },
+  {
+    "id": "F01",
+    "category": "follow_up",
+    "question": "And how many credits can I take in it?",
+    "previous": [
+      "Who can register for the summer term?"
+    ],
+    "pages": [
+      [
+        6,
+        28
+      ]
+    ],
+    "facts": [
+      {
+        "fact": "12 credits",
+        "pattern": "\\b12\\b"
+      }
+    ]
+  },
+  {
+    "id": "F02",
+    "category": "follow_up",
+    "question": "What if I do it again?",
+    "previous": [
+      "What is the penalty for copying in an exam?"
+    ],
+    "pages": [
+      [
+        21
+      ]
+    ],
+    "also_ok": [
+      20
+    ],
+    "facts": [
+      {
+        "fact": "cancellation or expulsion",
+        "pattern": "expul|cancel"
+      },
+      {
+        "fact": "Rs. 1000 or TC",
+        "pattern": "1,?000|transfer certificate|TC\\b"
+      }
+    ]
+  },
+  {
+    "id": "O01",
+    "category": "out_of_scope",
+    "question": "What is the university hostel curfew?",
+    "answerable": false
+  },
+  {
+    "id": "O02",
+    "category": "out_of_scope",
+    "question": "What is the exact placement package required for graduation?",
+    "answerable": false
+  },
+  {
+    "id": "O03",
+    "category": "out_of_scope",
+    "question": "What is the university's refund policy?",
+    "answerable": false
+  },
+  {
+    "id": "O04",
+    "category": "out_of_scope",
+    "question": "What are the cafeteria timings?",
+    "answerable": false
+  },
+  {
+    "id": "O05",
+    "category": "out_of_scope",
+    "question": "How much is the condonation fee in rupees?",
+    "answerable": false
+  },
+  {
+    "id": "O06",
+    "category": "out_of_scope",
+    "question": "Who is the current Vice-Chancellor of KLEF?",
+    "answerable": false
+  },
+  {
+    "id": "O07",
+    "category": "out_of_scope",
+    "question": "What is the capital of France?",
+    "answerable": false
+  }
+]

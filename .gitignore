@@ -1,0 +1,10 @@
+.env
+.venv/
+node_modules/
+dist/
+data/chroma_db/
+__pycache__/
+.pytest_cache/
+.DS_Store
+*.log
+data/documents/

@@ -1,0 +1,239 @@
+{
+  "_about": "Transcription of tables that text extraction cannot read (images, or merged header cells). Source data only: it is chunked and retrieved like the rest of the PDF. tests/test_ingestion.py cross-checks it against OCR.",
+  "pdf_sha256": "5de2bb56eb85dc2653788434b2405f3a9461478c99a154ba05c22bba5a69932c",
+  "tables": [
+    {
+      "page": 4,
+      "bbox": [
+        51,
+        439,
+        529,
+        791
+      ],
+      "section": "Academic Flexibilities",
+      "subsection": "Program Add-ons",
+      "title": "Table: Degree awarded for each combination of program add-on and major flexibility",
+      "columns": [
+        "Program add-on",
+        "No Major Flexibility",
+        "Honors",
+        "Honors through Research",
+        "Honors through Innovation",
+        "Honors through Experiential Learning"
+      ],
+      "rows": [
+        [
+          "No Program Add-On",
+          "B.Tech.",
+          "B.Tech. (Honors)",
+          "B.Tech. (Honors through Research)",
+          "B.Tech. (Honors through Innovation)",
+          "B.Tech. (Honors through Experiential Learning)"
+        ],
+        [
+          "Specialization",
+          "B.Tech. with Specialization",
+          "B.Tech. (Honors) with Specialization",
+          "B.Tech. (Honors through Research) with Specialization",
+          "B.Tech. (Honors through innovation) with Specialization",
+          "B.Tech. (Honors through Experiential Learning) with Specialization"
+        ],
+        [
+          "Minor",
+          "B.Tech. with Minor",
+          "B.Tech. (Honors) with Minor",
+          "B.Tech. (Honors through Research) with Minor",
+          "B.Tech. (Honors through Innovation) with Minor",
+          "B.Tech. (Honors through Experiential Learning) with Minor"
+        ],
+        [
+          "Double Major",
+          "B.Tech. with Second Major",
+          "B.Tech. (Honors) with Second Major",
+          "B.Tech. (Honors through Research) with Second Major",
+          "B.Tech. (Honors through innovation) with Second Major",
+          "B.Tech. (Honors through Experiential Learning) with Second Major"
+        ]
+      ],
+      "image_digest": "a9940027f5b8ad288ed125133753ab62"
+    },
+    {
+      "page": 12,
+      "bbox": [
+        50,
+        660,
+        545,
+        752
+      ],
+      "section": "Assessment & Evaluation",
+      "subsection": "",
+      "title": "Table: Weightage of evaluation and minimum requirement for pass",
+      "columns": [
+        "College / School Name",
+        "Semester-In Evaluation (Weightage in percent) (A)",
+        "Sem End Examination (Weightage in percent) (B)",
+        "Minimum requirement for pass percent in (A+B) total",
+        "Minimum requirement for pass percent in B (Sem End Examination alone)"
+      ],
+      "rows": [
+        [
+          "College of Engineering",
+          "60",
+          "40",
+          "40",
+          "40"
+        ]
+      ]
+    },
+    {
+      "page": 15,
+      "bbox": [
+        51,
+        163,
+        510,
+        386
+      ],
+      "section": "Grading Process",
+      "subsection": "(i) Absolute Grading",
+      "title": "Table: Absolute grading - letter grade and grade point for each percentage of marks",
+      "columns": [
+        "Performance",
+        "Letter Grade",
+        "Grade Point",
+        "Percentage of marks"
+      ],
+      "rows": [
+        [
+          "Outstanding",
+          "O",
+          "10",
+          "90 - 100"
+        ],
+        [
+          "Excellent",
+          "A+",
+          "9",
+          "80 - 89"
+        ],
+        [
+          "Very Good",
+          "A",
+          "8",
+          "70 - 79"
+        ],
+        [
+          "Good",
+          "B+",
+          "7",
+          "60 - 69"
+        ],
+        [
+          "Above Average",
+          "B",
+          "6",
+          "50 - 59"
+        ],
+        [
+          "Average",
+          "C",
+          "5",
+          "46 - 49"
+        ],
+        [
+          "Pass",
+          "P",
+          "4",
+          "40 - 45"
+        ],
+        [
+          "Fail",
+          "F",
+          "0",
+          "0 - 39"
+        ],
+        [
+          "Absent",
+          "AB",
+          "0",
+          "Absent"
+        ]
+      ],
+      "image_digest": "dd03b473c704002ef126226abcde3c0a"
+    },
+    {
+      "page": 15,
+      "bbox": [
+        51,
+        433,
+        514,
+        700
+      ],
+      "section": "Grading Process",
+      "subsection": "(ii) Relative Grading",
+      "title": "Table: Relative grading - how each letter grade is calculated (μ = class mean, σ = standard deviation)",
+      "columns": [
+        "Letter Grade",
+        "Grade Point",
+        "Grade Calculation"
+      ],
+      "rows": [
+        [
+          "O",
+          "10",
+          "total marks >= 90% and total marks >= mean + 1.50σ"
+        ],
+        [
+          "A+",
+          "9",
+          "μ+0.50σ <= total marks < μ+1.50σ"
+        ],
+        [
+          "A",
+          "8",
+          "μ <= total marks < μ+0.50σ"
+        ],
+        [
+          "B+",
+          "7",
+          "μ-0.50σ <= total marks < μ"
+        ],
+        [
+          "B",
+          "6",
+          "μ-1.00σ <= total marks < μ-0.50σ"
+        ],
+        [
+          "C",
+          "5",
+          "μ-1.25σ <= total marks < μ-1.00σ"
+        ],
+        [
+          "P",
+          "4",
+          "μ-1.50σ <= total marks < μ-1.25σ or ≥40"
+        ],
+        [
+          "F",
+          "0",
+          "total marks <μ-1.50σ or total marks <=39"
+        ],
+        [
+          "AB",
+          "0",
+          "Absent"
+        ]
+      ],
+      "image_digest": "9927c7131b517b570e8868802403abad"
+    }
+  ],
+  "inline_symbols": [
+    {
+      "find": "is the mean mark of the class",
+      "replace": "μ is the mean mark of the class"
+    },
+    {
+      "find": "is the standard deviation of the marks",
+      "replace": "σ is the standard deviation of the marks"
+    }
+  ]
+}

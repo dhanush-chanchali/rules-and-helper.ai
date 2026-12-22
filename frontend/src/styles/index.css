@@ -1,0 +1,56 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/figtree';
+@import '@fontsource-variable/newsreader';
+
+@theme {
+  --font-sans: 'Figtree Variable', system-ui, sans-serif;
+  --font-serif: 'Newsreader Variable', Georgia, serif;
+  --color-navy: #101827;
+  --color-slate-deep: #1e293b;
+  --color-gold: #d6b36a;
+  --color-gold-ink: #80601f;
+  --color-gold-wash: #f7f0e0;
+  --color-paper: #f8fafc;
+  --color-line: #e2e8f0;
+  --color-ink: #1e293b;
+  --color-soft: #55647a;
+  --color-mist: #94a3b8;
+  --shadow-lift: 0 2px 4px rgb(16 24 39 / 0.06), 0 22px 44px -14px rgb(16 24 39 / 0.24);
+  --shadow-panel: 0 1px 2px rgb(16 24 39 / 0.05), 0 12px 32px -12px rgb(16 24 39 / 0.14);
+}
+
+html, body, #root { height: 100%; }
+body { -webkit-font-smoothing: antialiased; background: var(--color-paper); color: var(--color-ink); font-family: var(--font-sans); }
+header p { text-wrap-style: balance; }
+p, li { text-wrap-style: pretty; }
+button { cursor: pointer; }
+button:disabled { cursor: not-allowed; }
+:focus-visible:not(textarea, input) { outline: 2px solid var(--color-gold); outline-offset: 2px; }
+
+/* The dark opening screens: light falls from the upper right, behind the pages. */
+.stage { background: radial-gradient(90% 80% at 82% 18%, #2a3a5c 0%, #18233a 42%, var(--color-navy) 78%); color: var(--color-paper); }
+::selection { background: var(--color-gold); color: var(--color-navy); }
+
+.shimmer { background: linear-gradient(90deg, var(--color-line) 25%, #f4f7fa 50%, var(--color-line) 75%); background-size: 200% 100%; animation: shimmer 1.4s linear infinite; }
+@keyframes shimmer { to { background-position: -200% 0; } }
+
+.answer { font-size: 1.0625rem; line-height: 1.7; }
+.answer p { margin: 0 0 0.7rem; }
+.answer ul, .answer ol { margin: 0 0 0.9rem; padding-left: 1.2rem; }
+.answer ul { list-style: disc; }
+.answer ol { list-style: decimal; }
+.answer li { margin: 0.45rem 0; padding-left: 0.2rem; }
+.answer li::marker { color: var(--color-gold); }
+
+.answer p:has(> strong:only-child) { margin-top: 1.1rem; margin-bottom: 0.35rem; font-size: 1.05em; }
+.answer > :first-child { margin-top: 0; }
+.answer table { width: 100%; border-collapse: collapse; margin: 0 0 0.9rem; font-size: 0.92em; }
+.answer th, .answer td { border-bottom: 1px solid var(--color-line); padding: 0.4rem 0.6rem; text-align: left; }
+.answer > :last-child { margin-bottom: 0; }
+
+@keyframes view { from { opacity: 0; } }
+.view { animation: view 0.18s ease-out; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
